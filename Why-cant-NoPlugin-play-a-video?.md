@@ -1,5 +1,7 @@
-QuickChrome works by forcing old QuickTime player embedded videos to play in Chrome's own HTML5 video player. This means that QuickChrome is limited to supporting video formats that Chrome itself can play.
+NoPlugin works by forcing old plugin media to play in your browsers's own HTML5 video player. This means that NoPlugin is limited to playing video and audio files that your browser itself can play.
 
-QuickChrome can play **MP4**, **MP3**, **M4A**, and **WAV** files. QuickChrome cannot play **MOV**, **QT**, and other file formats developed specifically for QuickTime Player.
+NoPlugin can only play **MP4**, **MP3**, **M4A**, and **WAV** files in the browser.
 
-When QuickChrome cannot play a certain file, it allows you to download the file and play it with another application on your computer. We recommend using [VLC Media Player](http://www.videolan.org/vlc/index.html) if you need a media player.
+If NoPlugin cannot play a certain file, it will give you a button to open the file with a media player on your computer. We recommend using [VLC Media Player](http://www.videolan.org/vlc/index.html), it will play just about every video and audio file used by plugins.
+
+You may need to download [RealPlayer 16](http://cache-download.real.com/free/support/win/16/RealPlayer_eu.exe) to play RealPlayer content.
