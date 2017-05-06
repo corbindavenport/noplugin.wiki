@@ -7,4 +7,4 @@ To better explain, here's every permission NoPlugin needs and what it uses it fo
 * **Display notifications**: When downloaded files are done, it shows a notification. Pretty simple.
 * **Open downloaded files**: The notification for downloaded files includes a button to open the file.
 
-As stated earlier, NoPlugin only uses it's permissions for those exact purposes.
+As stated earlier, NoPlugin only uses its permissions for those exact purposes.
