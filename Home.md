@@ -1,1 +1,1 @@
-Welcome to the quickchrome wiki!
+Welcome to the NoPlugin wiki!
